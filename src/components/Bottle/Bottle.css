@@ -1,0 +1,10 @@
+.bottle {
+  border: 2px solid cyan;
+  padding: 20-px;
+  margin: 20-px;
+  border-radius: 15px;
+}
+
+.bottle img {
+  width: 200px;
+}
